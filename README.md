@@ -30,7 +30,7 @@ This repo aims to **reproduce Fig. 2 and Fig. 3** from:
 - **`SW_n16.f90`** – **Schulten-Wolynes** semiclassical dynamics.  
   Closed form expression, but fails to capture the correct long-time behaviour of the electron spin dynamics.
 
-- **`sw.f90`**, **`sc.f90`**, **`qm.f90`** are newer versions of the the 3 codes above, **`qm.F90`** is about 300 times faster than **`QM_nN_fast.f90`**, the original code took a few weeks to develop, run and plot the graph. These new codes are from one single prompt with the paper attached to Codex GPT-6.3-Astra, it was able to read the paper, write all the codes, run all the codes, then finish plotting the graphs in 9 min 47 s. 
+- **`sw.f90`**, **`sc.f90`**, **`qm.f90`** are newer versions of the the 3 codes above, **`qm.f90`** is about 300 times faster than **`QM_nN_fast.f90`**, the original code took a few weeks to develop, run and plot the graph. These new codes are from one single prompt with the paper attached to Codex GPT-6.3-Astra, it was able to read the paper, write all the codes, run all the codes, then finish plotting the graphs in 9 min 47 s. 
 
 ---
 
